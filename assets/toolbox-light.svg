@@ -73,13 +73,13 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consola
 <text x="810.0" y="604.0" font-size="24" fill="#1C1917">Meta Quest</text>
 <text x="56.0" y="704.0" font-size="22" font-weight="700" letter-spacing="3" fill="#B45309">MATERIAL</text>
 <rect x="276.0" y="680" width="548.6" height="30" fill="url(#hatch)" stroke="#1C1917" stroke-width="1.2"/>
-<rect x="824.6" y="680" width="117.2" height="30" fill="url(#hatch2)" stroke="#1C1917" stroke-width="1.2"/>
-<rect x="941.8" y="680" width="78.1" height="30" fill="url(#dots)" stroke="#1C1917" stroke-width="1.2"/>
-<rect x="1019.9" y="680" width="55.6" height="30" fill="#E2DACB" stroke="#1C1917" stroke-width="1.2"/>
-<rect x="1075.4" y="680" width="33.9" height="30" fill="#CFC6B3" stroke="#1C1917" stroke-width="1.2"/>
-<rect x="1109.3" y="680" width="33.9" height="30" fill="#CFC6B3" stroke="#1C1917" stroke-width="1.2"/>
+<rect x="824.6" y="680" width="116.3" height="30" fill="url(#hatch2)" stroke="#1C1917" stroke-width="1.2"/>
+<rect x="940.9" y="680" width="78.1" height="30" fill="url(#dots)" stroke="#1C1917" stroke-width="1.2"/>
+<rect x="1019.0" y="680" width="55.6" height="30" fill="#E2DACB" stroke="#1C1917" stroke-width="1.2"/>
+<rect x="1074.6" y="680" width="33.9" height="30" fill="#CFC6B3" stroke="#1C1917" stroke-width="1.2"/>
+<rect x="1108.4" y="680" width="34.7" height="30" fill="#CFC6B3" stroke="#1C1917" stroke-width="1.2"/>
 <text x="276.0" y="746.0" font-size="20" fill="#1C1917">TypeScript 63.2%</text>
-<text x="508.4" y="746.0" font-size="20" fill="#6B6459">Rust 13.5%</text>
+<text x="508.4" y="746.0" font-size="20" fill="#6B6459">Rust 13.4%</text>
 <text x="666.4" y="746.0" font-size="20" fill="#6B6459">JavaScript 9%</text>
-<text x="861.6" y="746.0" font-size="20" fill="#6B6459">+3 more 14.2%</text>
+<text x="861.6" y="746.0" font-size="20" fill="#6B6459">+3 more 14.3%</text>
 </svg>
