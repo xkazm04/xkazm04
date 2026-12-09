@@ -1,7 +1,7 @@
 <a href="https://github.com/xkazm04">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/title-light.svg?v=20261208" />
-  <img alt="kazii, The Builder. 68,995 contributions in the last 12 months, 128-day streak, 71 public repos" src="assets/title-dark.svg?v=20261208" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/title-light.svg?v=20261209" />
+  <img alt="kazii, The Builder. 69,207 contributions in the last 12 months, 129-day streak, 71 public repos" src="assets/title-dark.svg?v=20261209" width="100%" />
 </picture>
 </a>
 
@@ -12,8 +12,8 @@
 I build local-first software: tools that run on your machine, keep your data there, and put AI agents to work on real projects. Most of it is TypeScript and Rust, with some C++ and C# when the target is a VR headset.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/spec-light.svg?v=20261208" />
-  <img alt="Specification: state in SQLite on your machine, agents do the work, a person approves what ships" src="assets/spec-dark.svg?v=20261208" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/spec-light.svg?v=20261209" />
+  <img alt="Specification: state in SQLite on your machine, agents do the work, a person approves what ships" src="assets/spec-dark.svg?v=20261209" width="100%" />
 </picture>
 
 1. **Local-first by default.** State lives in SQLite on the user's machine. Nothing leaves unless they send it.
@@ -21,30 +21,30 @@ I build local-first software: tools that run on your machine, keep your data the
 3. **Ship the whole thing.** Desktop app, backend, observability and the site that explains it.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/log-light.svg?v=20261208" />
-  <img alt="Build log: 68,995 contributions in the last 12 months as weekly columns, 128-day streak" src="assets/log-dark.svg?v=20261208" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/log-light.svg?v=20261209" />
+  <img alt="Build log: 69,207 contributions in the last 12 months as weekly columns, 129-day streak" src="assets/log-dark.svg?v=20261209" width="100%" />
 </picture>
 
 <details>
 <summary><b>Latest pushes</b> &nbsp;<sub>28 of 71 public repos pushed in the last 30 days</sub></summary>
 
-- `2026-12-08` &nbsp;**[personas](https://github.com/xkazm04/personas)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;Local-first desktop app for building AI agents, connecting them to your tools, running them on triggers, and orchestrating teams of them on real software projects.
-- `2026-12-08` &nbsp;**[athena-muse](https://github.com/xkazm04/athena-muse)** &nbsp;<sub>PYTHON</sub>
-- `2026-12-08` &nbsp;**[ai-registry](https://github.com/xkazm04/ai-registry)** &nbsp;<sub>JAVASCRIPT</sub> &nbsp;Example AI development registry - skills, practices and org memory that ascent onboards, indexes and tracks.
-- `2026-12-08` &nbsp;**[sphinx](https://github.com/xkazm04/sphinx)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;Sphinx: a voice game where AI characters guard a secret word. Twilio ConversationRelay + Claude.
+- `2026-12-09` &nbsp;**[gravitone-gcloud](https://github.com/xkazm04/gravitone-gcloud)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;Content creation studio prototyped UI-first — Next.js 16, React 19, Tailwind v4.
+- `2026-12-08` &nbsp;**[lighttrack](https://github.com/xkazm04/lighttrack)** &nbsp;<sub>RUST</sub> &nbsp;Self-hosted LLM observability and LLM-as-judge scoring. Your data stays in your own SQLite, Postgres or Firestore.
 - `2026-12-08` &nbsp;**[ringside](https://github.com/xkazm04/ringside)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;Ringside: a phone line for game characters (local bridge, protocol v1, Claude performer)
+- `2026-12-08` &nbsp;**[ai-registry](https://github.com/xkazm04/ai-registry)** &nbsp;<sub>JAVASCRIPT</sub> &nbsp;Example AI development registry - skills, practices and org memory that ascent onboards, indexes and tracks.
+- `2026-12-08` &nbsp;**[athena-muse](https://github.com/xkazm04/athena-muse)** &nbsp;<sub>PYTHON</sub>
+- `2026-12-08` &nbsp;**[personas](https://github.com/xkazm04/personas)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;Local-first desktop app for building AI agents, connecting them to your tools, running them on triggers, and orchestrating teams of them on real software projects.
+- `2026-12-08` &nbsp;**[sphinx](https://github.com/xkazm04/sphinx)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;Sphinx: a voice game where AI characters guard a secret word. Twilio ConversationRelay + Claude.
 - `2026-12-08` &nbsp;**[mage-arena](https://github.com/xkazm04/mage-arena)** &nbsp;<sub>C++</sub> &nbsp;Seated, hands-first spell duel for Meta Quest (Unreal Engine 5.8) - Meta VR Start Developer Competition 2026
-- `2026-12-08` &nbsp;**[personas-web](https://github.com/xkazm04/personas-web)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;Marketing site, dashboard and API routes for Personas — a platform for building and orchestrating multi-agent AI pipelines.
-- `2026-12-07` &nbsp;**[thirdlife](https://github.com/xkazm04/thirdlife)** &nbsp;<sub>GDSCRIPT</sub> &nbsp;Do not go outside
 
-Code by size: TypeScript 62.6% · Rust 13.3% · JavaScript 9.1% · Python 6.4% · GDScript 3.9% · Other 4.7%
+Code by size: TypeScript 62.7% · Rust 13.3% · JavaScript 9% · Python 6.4% · GDScript 3.9% · Other 4.7%
 
 </details>
 
 <a href="https://github.com/xkazm04?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/assemblies-light.svg?v=20261208" />
-  <img alt="Assemblies: six flagship projects drawn as isometric parts" src="assets/assemblies-dark.svg?v=20261208" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/assemblies-light.svg?v=20261209" />
+  <img alt="Assemblies: six flagship projects drawn as isometric parts" src="assets/assemblies-dark.svg?v=20261209" width="100%" />
 </picture>
 </a>
 
@@ -101,8 +101,8 @@ Code by size: TypeScript 62.6% · Rust 13.3% · JavaScript 9.1% · Python 6.4% �
 
 <a href="https://github.com/xkazm04/bp">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/vr-light.svg?v=20261208" />
-  <img alt="bp concept art: the product as a blueprint on a backlit light table, the lamp agent asking for a decision. bp in-engine capture: the same table in Unreal 5.8, drawn from a real product's plan, pins and decision card" src="assets/vr-dark.svg?v=20261208" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/vr-light.svg?v=20261209" />
+  <img alt="bp concept art: the product as a blueprint on a backlit light table, the lamp agent asking for a decision. bp in-engine capture: the same table in Unreal 5.8, drawn from a real product's plan, pins and decision card" src="assets/vr-dark.svg?v=20261209" width="100%" />
 </picture>
 </a>
 
@@ -110,8 +110,8 @@ Code by size: TypeScript 62.6% · Rust 13.3% · JavaScript 9.1% · Python 6.4% �
 <sub>Left: concept art, the product as a blueprint on a backlit light table, the lamp agent asking for a decision. Right: in-engine capture, the same table in Unreal 5.8, drawn from a real product's plan, pins and decision card.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/toolbox-light.svg?v=20261208" />
-  <img alt="Standard parts: TypeScript, Rust, Python, C++, C#, React 19, Next.js 16, Tauri 2, Tailwind v4, SQLite, PostgreSQL, Firestore, Claude Code, MCP, LLM-as-judge, Ollama, Unreal Engine 5, Unity, Meta Quest" src="assets/toolbox-dark.svg?v=20261208" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/toolbox-light.svg?v=20261209" />
+  <img alt="Standard parts: TypeScript, Rust, Python, C++, C#, React 19, Next.js 16, Tauri 2, Tailwind v4, SQLite, PostgreSQL, Firestore, Claude Code, MCP, LLM-as-judge, Ollama, Unreal Engine 5, Unity, Meta Quest" src="assets/toolbox-dark.svg?v=20261209" width="100%" />
 </picture>
 
-<p align="center"><sub>kazii · The Builder · sheets regenerated daily from live GitHub data · last fetch 2026-12-08</sub></p>
+<p align="center"><sub>kazii · The Builder · sheets regenerated daily from live GitHub data · last fetch 2026-12-09</sub></p>
