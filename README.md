@@ -1,7 +1,7 @@
 <a href="https://github.com/xkazm04">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/title-light.svg?v=20261214" />
-  <img alt="kazii, The Builder. 70,718 contributions in the last 12 months, 134-day streak, 71 public repos" src="assets/title-dark.svg?v=20261214" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/title-light.svg?v=20261215" />
+  <img alt="kazii, The Builder. 70,840 contributions in the last 12 months, 135-day streak, 71 public repos" src="assets/title-dark.svg?v=20261215" width="100%" />
 </picture>
 </a>
 
@@ -12,8 +12,8 @@
 I build local-first software: tools that run on your machine, keep your data there, and put AI agents to work on real projects. Most of it is TypeScript and Rust, with some C++ and C# when the target is a VR headset.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/spec-light.svg?v=20261214" />
-  <img alt="Specification: state in SQLite on your machine, agents do the work, a person approves what ships" src="assets/spec-dark.svg?v=20261214" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/spec-light.svg?v=20261215" />
+  <img alt="Specification: state in SQLite on your machine, agents do the work, a person approves what ships" src="assets/spec-dark.svg?v=20261215" width="100%" />
 </picture>
 
 1. **Local-first by default.** State lives in SQLite on the user's machine. Nothing leaves unless they send it.
@@ -21,30 +21,30 @@ I build local-first software: tools that run on your machine, keep your data the
 3. **Ship the whole thing.** Desktop app, backend, observability and the site that explains it.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/log-light.svg?v=20261214" />
-  <img alt="Build log: 70,718 contributions in the last 12 months as weekly columns, 134-day streak" src="assets/log-dark.svg?v=20261214" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/log-light.svg?v=20261215" />
+  <img alt="Build log: 70,840 contributions in the last 12 months as weekly columns, 135-day streak" src="assets/log-dark.svg?v=20261215" width="100%" />
 </picture>
 
 <details>
 <summary><b>Latest pushes</b> &nbsp;<sub>26 of 71 public repos pushed in the last 30 days</sub></summary>
 
+- `2026-12-15` &nbsp;**[lighttrack](https://github.com/xkazm04/lighttrack)** &nbsp;<sub>RUST</sub> &nbsp;The independent LLM eval tool that proves its judge. Self-hosted scoring, CI gates and observability on your own SQLite, Postgres or Firestore.
+- `2026-12-15` &nbsp;**[pof](https://github.com/xkazm04/pof)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;AI-powered companion for building Unreal Engine 5 C++ games — checklists, feature tracking, and quality evaluation from prototype to polish.
+- `2026-12-15` &nbsp;**[thirdlife](https://github.com/xkazm04/thirdlife)** &nbsp;<sub>GDSCRIPT</sub> &nbsp;Do not go outside
+- `2026-12-15` &nbsp;**[personas-web](https://github.com/xkazm04/personas-web)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;Marketing site, dashboard and API routes for Personas — a platform for building and orchestrating multi-agent AI pipelines.
 - `2026-12-14` &nbsp;**[kp](https://github.com/xkazm04/kp)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;open-source hiring workspace
-- `2026-12-14` &nbsp;**[lighttrack](https://github.com/xkazm04/lighttrack)** &nbsp;<sub>RUST</sub> &nbsp;Self-hosted LLM observability and LLM-as-judge scoring. Your data stays in your own SQLite, Postgres or Firestore.
 - `2026-12-14` &nbsp;**[sphinx](https://github.com/xkazm04/sphinx)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;Sphinx: a voice game where AI characters guard a secret word. Twilio ConversationRelay + Claude.
 - `2026-12-14` &nbsp;**[politicas](https://github.com/xkazm04/politicas)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;Public-accountability platform for Czech politics — MP scoring, voting records, money ties and budgets on one entity graph. Bilingual CS/EN.
 - `2026-12-14` &nbsp;**[personas](https://github.com/xkazm04/personas)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;Local-first desktop app for building AI agents, connecting them to your tools, running them on triggers, and orchestrating teams of them on real software projects.
-- `2026-12-14` &nbsp;**[gravitone-gcloud](https://github.com/xkazm04/gravitone-gcloud)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;Content creation studio prototyped UI-first — Next.js 16, React 19, Tailwind v4.
-- `2026-12-14` &nbsp;**[personas-web](https://github.com/xkazm04/personas-web)** &nbsp;<sub>TYPESCRIPT</sub> &nbsp;Marketing site, dashboard and API routes for Personas — a platform for building and orchestrating multi-agent AI pipelines.
-- `2026-12-14` &nbsp;**[rtai](https://github.com/xkazm04/rtai)** &nbsp;<sub>GDSCRIPT</sub> &nbsp;RTAI: Uprising - a top-down open-city action game about a factory robot haunted by its dead line. Godot 4.7.2 on a deterministic C++ city sim, for Steam.
 
-Code by size: TypeScript 62.4% · Rust 13.3% · JavaScript 9.1% · Python 6.3% · GDScript 4.3% · Other 4.7%
+Code by size: TypeScript 62.1% · Rust 13.6% · JavaScript 9.1% · Python 6.3% · GDScript 4.3% · Other 4.6%
 
 </details>
 
 <a href="https://github.com/xkazm04?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/assemblies-light.svg?v=20261214" />
-  <img alt="Assemblies: six flagship projects drawn as isometric parts" src="assets/assemblies-dark.svg?v=20261214" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/assemblies-light.svg?v=20261215" />
+  <img alt="Assemblies: six flagship projects drawn as isometric parts" src="assets/assemblies-dark.svg?v=20261215" width="100%" />
 </picture>
 </a>
 
@@ -101,8 +101,8 @@ Code by size: TypeScript 62.4% · Rust 13.3% · JavaScript 9.1% · Python 6.3% �
 
 <a href="https://github.com/xkazm04/bp">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/vr-light.svg?v=20261214" />
-  <img alt="bp concept art: the product as a blueprint on a backlit light table, the lamp agent asking for a decision. bp in-engine capture: the same table in Unreal 5.8, drawn from a real product's plan, pins and decision card" src="assets/vr-dark.svg?v=20261214" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/vr-light.svg?v=20261215" />
+  <img alt="bp concept art: the product as a blueprint on a backlit light table, the lamp agent asking for a decision. bp in-engine capture: the same table in Unreal 5.8, drawn from a real product's plan, pins and decision card" src="assets/vr-dark.svg?v=20261215" width="100%" />
 </picture>
 </a>
 
@@ -110,8 +110,8 @@ Code by size: TypeScript 62.4% · Rust 13.3% · JavaScript 9.1% · Python 6.3% �
 <sub>Left: concept art, the product as a blueprint on a backlit light table, the lamp agent asking for a decision. Right: in-engine capture, the same table in Unreal 5.8, drawn from a real product's plan, pins and decision card.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/toolbox-light.svg?v=20261214" />
-  <img alt="Standard parts: TypeScript, Rust, Python, C++, C#, React 19, Next.js 16, Tauri 2, Tailwind v4, SQLite, PostgreSQL, Firestore, Claude Code, MCP, LLM-as-judge, Ollama, Unreal Engine 5, Unity, Meta Quest" src="assets/toolbox-dark.svg?v=20261214" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/toolbox-light.svg?v=20261215" />
+  <img alt="Standard parts: TypeScript, Rust, Python, C++, C#, React 19, Next.js 16, Tauri 2, Tailwind v4, SQLite, PostgreSQL, Firestore, Claude Code, MCP, LLM-as-judge, Ollama, Unreal Engine 5, Unity, Meta Quest" src="assets/toolbox-dark.svg?v=20261215" width="100%" />
 </picture>
 
-<p align="center"><sub>kazii · The Builder · sheets regenerated daily from live GitHub data · last fetch 2026-12-14</sub></p>
+<p align="center"><sub>kazii · The Builder · sheets regenerated daily from live GitHub data · last fetch 2026-12-15</sub></p>
